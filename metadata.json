@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Horizon Bank",
+  "description": "نظام مصرفي ذكي متكامل لإدارة الحسابات والتحويلات المالية الآمنة وإصدار العملات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
